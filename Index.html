@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elysara - E-Commerce Store</title>
+    <link rel="stylesheet" href="Assets/CSS/style.css">
+    <script src="Assets/JS/script.js"></script>
+    <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- ===================================
+     SECTION 1: HEADER (UPDATED)
+     Add this at the beginning of your <body> tag
+     =================================== -->
+
+<header class="header">
+    <div class="container">
+        <div class="header__wrapper">
+            <!-- Logo -->
+            <div class="header__logo">
+                <a href="#" class="logo">Elysara</a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <div class="header__menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="header__nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#" class="nav__link nav__link--active">HOME</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">SHOP</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">FEATURES</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">CONTACT</a></li>
+                </ul>
+            </nav>
+
+            <!-- Right Side Icons -->
+            <div class="header__actions">
+                <!-- Shopping Cart -->
+                <a href="#" class="header__icon header__icon--cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge">2</span>
+                </a>
+
+                <!-- Login Button -->
+                <a href="#" class="btn btn--outline">LOGIN</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+   
+    <!-- ===================================
+     SECTION 2: HERO BANNER (UPDATED)
+     Add this after the header in index.html
+     =================================== -->
+
+<section class="hero">
+    <div class="container">
+        <div class="hero__wrapper">
+            <!-- Left Content -->
+            <div class="hero__content">
+                <p class="hero__subtitle">Class's Exclusive</p>
+                <h1 class="hero__title">
+                    Women's <span class="hero__title-highlight">collection!</span>
+                </h1>
+                <p class="hero__description">UPTO 40% OFF</p>
+                <a href="#" class="btn btn--dark hero__btn">
+                    SHOP NOW
+                    <i class="fas fa-arrow-right btn__icon"></i>
+                </a>
+            </div>
+
+            <!-- Right Image -->
+            <div class="hero__image">
+                <div class="hero__image-wrapper">
+                    <!-- Decorative dots -->
+                    <div class="hero__dots hero__dots--top-right"></div>
+                    <div class="hero__dots hero__dots--bottom-left"></div>
+                    
+                    <!-- Image from Unsplash -->
+                    <div class="hero__img-placeholder">
+                        <img src="Assets/Images/Hero Section/photo-1562572159-4efc207f5aff.avif" alt="Women's Fashion Collection">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <!-- ===================================
+     SECTION 3: SHOP BY CATEGORIES (UPDATED)
+     Add this after the hero section in index.html
+     =================================== -->
+
+<section class="categories">
+    <div class="container">
+        <!-- Section Header -->
+        <div class="categories__header">
+            <h2 class="section-title">Shop by categories</h2>
+            
+            <!-- Navigation Buttons (UI Only - No JS yet) -->
+            <div class="categories__nav">
+                <button class="nav-btn nav-btn--prev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="nav-btn nav-btn--next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Categories Slider Container -->
+        <div class="categories__slider">
+            <div class="categories__wrapper">
+                
+                <!-- Category Card 1 -->
+                <div class="category-card">
+                    <div class="category-card__image">
+                        <img src="Assets/Images/Categories Section/Image-1.avif" alt="Casual wear">
+                    </div>
+                    <div class="category-card__overlay">
+                        <h3 class="category-card__title">Casual wear</h3>
+                    </div>
+                </div>
+
+                <!-- Category Card 2 -->
+                <div class="category-card">
+                    <div class="category-card__image">
+                        <img src="Assets/Images/Categories Section/Image-2.jfif" alt="Western wear">
+                    </div>
+                    <div class="category-card__overlay">
+                        <h3 class="category-card__title">Western wear</h3>
+                    </div>
+                </div>
+
+                <!-- Category Card 3 -->
+                <div class="category-card">
+                    <div class="category-card__image">
+                        <img src="Assets/Images/Categories Section/Image-3.jfif" alt="Ethnic wear">
+                    </div>
+                    <div class="category-card__overlay">
+                        <h3 class="category-card__title">Ethnic wear</h3>
+                    </div>
+                </div>
+
+                <!-- Additional Category Cards (for slider effect) -->
+                <div class="category-card">
+                    <div class="category-card__image">
+                        <img src="Assets/Images/Categories Section/Image-1.avif" alt="Formal wear">
+                    </div>
+                    <div class="category-card__overlay">
+                        <h3 class="category-card__title">Formal wear</h3>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================================
+     SECTION 4: OUR BESTSELLERS (UPDATED)
+     Add this after the categories section in index.html
+     =================================== -->
+
+<section class="bestsellers">
+    <div class="container">
+        <!-- Section Header -->
+        <h2 class="section-title section-title--center">Our Bestseller</h2>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+            
+            <!-- Product Card 1 -->
+            <div class="product-card">
+                <div class="product-card__image">
+                    <img src="Assets/Images/Best Sellers Section/Image-1.jfif" alt="Spread Collar Shirt">
+                    
+                    <!-- Wishlist Icon -->
+                    <button class="product-card__wishlist">
+                        <i class="far fa-heart"></i>
+                    </button>
+
+                    <!-- Add to Cart Button -->
+                    <button class="product-card__cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+                <div class="product-card__info">
+                    <h3 class="product-card__brand">Roadstar</h3>
+                    <p class="product-card__name">Spread Collar Shirt</p>
+                    <p class="product-card__price">$48.99</p>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card">
+                <div class="product-card__image">
+                    <img src="Assets/Images/Best Sellers Section/Image-2.jfif" alt="White Solid Formal Shirt">
+                    <button class="product-card__wishlist">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="product-card__cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+                <div class="product-card__info">
+                    <h3 class="product-card__brand">Alien Solly</h3>
+                    <p class="product-card__name">White Solid Formal Shirt</p>
+                    <p class="product-card__price">$39.00</p>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card">
+                <div class="product-card__image">
+                    <img src="Assets/Images/Best Sellers Section/Image-3.jfif" alt="Shine On Me Blouse">
+                    <button class="product-card__wishlist">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="product-card__cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+                <div class="product-card__info">
+                    <h3 class="product-card__brand">Louis Philippe</h3>
+                    <p class="product-card__name">Shine On Me Blouse</p>
+                    <p class="product-card__price">$42.99</p>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="product-card">
+                <div class="product-card__image">
+                    <img src="Assets/Images/Best Sellers Section/Image-4.jfif" alt="Grey Solid Padded Jacket">
+                    <button class="product-card__wishlist">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="product-card__cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+                <div class="product-card__info">
+                    <h3 class="product-card__brand">Roadstar</h3>
+                    <p class="product-card__name">Grey Solid Padded Jacket</p>
+                    <p class="product-card__price">$32.99</p>
+                </div>
+            </div>
+
+            <!-- Product Card 5 -->
+            <div class="product-card">
+                <div class="product-card__image">
+                    <img src="Assets/Images/Best Sellers Section/Image-5.jfif" alt="Printed Loose T-shirt">
+                    <button class="product-card__wishlist">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="product-card__cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+                <div class="product-card__info">
+                    <h3 class="product-card__brand">Dleney</h3>
+                    <p class="product-card__name">Printed Loose T-shirt</p>
+                    <p class="product-card__price">$38.99</p>
+                </div>
+            </div>
+
+            <!-- Product Card 6 -->
+            <div class="product-card">
+                <div class="product-card__image">
+                    <img src="Assets/Images/Best Sellers Section/Image-6.jfif" alt="Summer Wind Crop Shirt">
+                    <button class="product-card__wishlist">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="product-card__cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+                <div class="product-card__info">
+                    <h3 class="product-card__brand">US Polo</h3>
+                    <p class="product-card__name">Summer Wind Crop Shirt</p>
+                    <p class="product-card__price">$39.95</p>
+                </div>
+            </div>
+
+            <!-- Product Card 7 -->
+            <div class="product-card">
+                <div class="product-card__image">
+                    <img src="Assets/Images/Best Sellers Section/Image-7.jfif" alt="Tailored Jacket">
+                    <button class="product-card__wishlist">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="product-card__cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+                <div class="product-card__info">
+                    <h3 class="product-card__brand">Fyla</h3>
+                    <p class="product-card__name">Tailored Jacket</p>
+                    <p class="product-card__price">$46.00</p>
+                </div>
+            </div>
+
+            <!-- Product Card 8 -->
+            <div class="product-card">
+                <div class="product-card__image">
+                    <img src="Assets/Images/Best Sellers Section/Image-8.jfif" alt="Solid Round Neck T-shirt">
+                    <button class="product-card__wishlist">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="product-card__cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+                <div class="product-card__info">
+                    <h3 class="product-card__brand">Roadstar</h3>
+                    <p class="product-card__name">Solid Round Neck T-shirt</p>
+                    <p class="product-card__price">$36.00</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================================
+     SECTION 5: EXCLUSIVE OFFER
+     Add this after the bestsellers section in index.html
+     =================================== -->
+
+<section class="exclusive-offer">
+    <div class="container">
+        <div class="offer-card">
+            
+            <!-- Left Side - Image -->
+            <div class="offer-card__image">
+                <!-- Decorative dots -->
+                <div class="offer-card__dots offer-card__dots--left"></div>
+                
+                <img src="Assets/Images/Exclusive Offer Section/Image-1.jfif" alt="Exclusive Offer - Fashion">
+            </div>
+
+            <!-- Right Side - Content -->
+            <div class="offer-card__content">
+                <h2 class="offer-card__title">Exclusive offer</h2>
+                <p class="offer-card__description">
+                    Unlock the ultimate style upgrade with our exclusive offer Enjoy savings of up to 40% off on our latest New Arrivals
+                </p>
+
+                <!-- Countdown Timer -->
+                <div class="countdown-timer">
+                    <div class="countdown-timer__item">
+                        <div class="countdown-timer__value" id="days">06</div>
+                        <div class="countdown-timer__label">Days</div>
+                    </div>
+                    <div class="countdown-timer__item">
+                        <div class="countdown-timer__value" id="hours">18</div>
+                        <div class="countdown-timer__label">Hours</div>
+                    </div>
+                    <div class="countdown-timer__item">
+                        <div class="countdown-timer__value" id="minutes">48</div>
+                        <div class="countdown-timer__label">Min</div>
+                    </div>
+                    <div class="countdown-timer__item">
+                        <div class="countdown-timer__value" id="seconds">10</div>
+                        <div class="countdown-timer__label">Sec</div>
+                    </div>
+                </div>
+
+                <!-- CTA Button -->
+                <a href="#" class="btn btn--dark offer-card__btn">BUY NOW</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================================
+     SECTION 6: TESTIMONIALS (WHAT OUR CUSTOMER SAYS)
+     Add this after the exclusive offer section in index.html
+     =================================== -->
+
+<section class="testimonials">
+    <div class="container">
+        <!-- Section Header -->
+        <div class="testimonials__header">
+            <h2 class="section-title">What Our Customer Says</h2>
+            
+            <!-- Navigation Buttons (UI Only - No JS yet) -->
+            <div class="testimonials__nav">
+                <button class="nav-btn nav-btn--prev">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <button class="nav-btn nav-btn--next">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Testimonials Slider Container -->
+        <div class="testimonials__slider">
+            <div class="testimonials__wrapper">
+                
+                <!-- Testimonial Card 1 -->
+                <div class="testimonial-card">
+                    <!-- Star Rating -->
+                    <div class="testimonial-card__rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <!-- Review Text -->
+                    <p class="testimonial-card__review">
+                        The Customer Experience Was Exceptional From Start To Finish. The Website Is User-Friendly, The Checkout Process Was Smooth, And The Clothes I Ordered Fit Perfectly. I'm Beyond Satisfied!
+                    </p>
+
+                    <!-- Customer Info -->
+                    <div class="testimonial-card__customer">
+                        <img src="Assets/Images/Testimonials Section/Image-1.jfif" alt="Kristin Watson" class="testimonial-card__avatar">
+                        <div class="testimonial-card__details">
+                            <h4 class="testimonial-card__name">Kristin Watson</h4>
+                            <p class="testimonial-card__role">Fashion Designer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Card 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-card__rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-card__review">
+                        The Customer Experience Was Exceptional From Start To Finish. The Website Is User-Friendly, The Checkout Process Was Smooth, And The Clothes I Ordered Fit Perfectly. I'm Beyond Satisfied!
+                    </p>
+                    <div class="testimonial-card__customer">
+                        <img src="Assets/Images/Testimonials Section/Image-2.jfif" alt="Emily Wilson" class="testimonial-card__avatar">
+                        <div class="testimonial-card__details">
+                            <h4 class="testimonial-card__name">Emily Wilson</h4>
+                            <p class="testimonial-card__role">Fashion Designer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Card 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-card__rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-card__review">
+                        Nullam Sapien Elit, Dignissim Eu Viverra Et, Scelerisque Et Felis. Aliquam Egestas Dui Elit, Quis Tincidunt Lacus Aliquam Et.
+                    </p>
+                    <div class="testimonial-card__customer">
+                        <img src="Assets/Images/Testimonials Section/Image-3.jfif" alt="Esther Howard" class="testimonial-card__avatar">
+                        <div class="testimonial-card__details">
+                            <h4 class="testimonial-card__name">Esther Howard</h4>
+                            <p class="testimonial-card__role">Fashion Designer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Testimonial Cards (for slider effect) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-card__rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-card__review">
+                        Amazing quality and fast shipping! The products exceeded my expectations. The customer service team was incredibly helpful throughout my shopping experience.
+                    </p>
+                    <div class="testimonial-card__customer">
+                        <img src="Assets/Images/Testimonials Section/Image-4.jfif" alt="Robert Fox" class="testimonial-card__avatar">
+                        <div class="testimonial-card__details">
+                            <h4 class="testimonial-card__name">Robert Fox</h4>
+                            <p class="testimonial-card__role">Style Consultant</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================================
+     SECTION 7: SIGN UP FORM
+     Add this after the testimonials section in index.html
+     =================================== -->
+
+<section class="signup">
+    <div class="container">
+        <div class="signup-card">
+            
+            <!-- Left Section - Image Background -->
+            <div class="signup-card__image">
+                <!-- Logo positioned at top-left -->
+                <div class="signup-card__logo">
+                    <a href="#" class="logo">Elysara</a>
+                </div>
+                
+                <!-- Background Image -->
+                <img src="Assets/Images/Form Section/Image-1.jfif" alt="Fashion Model">
+            </div>
+
+            <!-- Right Section - Form -->
+            <div class="signup-card__form">
+                <div class="signup-form">
+                    <!-- Form Header -->
+                    <div class="signup-form__header">
+                        <h2 class="signup-form__title">Create New Account</h2>
+                        <p class="signup-form__subtitle">Please enter details</p>
+                    </div>
+
+                    <!-- Form Fields -->
+                    <form class="form" action="#" method="post">
+                        
+                        <!-- First Name -->
+                        <div class="form-group">
+                            <label for="first-name" class="form-label">First Name</label>
+                            <input 
+                                type="text" 
+                                id="first-name" 
+                                name="first-name" 
+                                class="form-input" 
+                                placeholder=""
+                                required
+                            >
+                        </div>
+
+                        <!-- Last Name -->
+                        <div class="form-group">
+                            <label for="last-name" class="form-label">Last Name</label>
+                            <input 
+                                type="text" 
+                                id="last-name" 
+                                name="last-name" 
+                                class="form-input" 
+                                placeholder=""
+                                required
+                            >
+                        </div>
+
+                        <!-- Email Address -->
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                class="form-input" 
+                                placeholder=""
+                                required
+                            >
+                        </div>
+
+                        <!-- Password -->
+                        <div class="form-group">
+                            <label for="password" class="form-label">Password</label>
+                            <input 
+                                type="password" 
+                                id="password" 
+                                name="password" 
+                                class="form-input" 
+                                placeholder=""
+                                required
+                            >
+                        </div>
+
+                        <!-- Terms and Conditions Checkbox -->
+                        <div class="form-group form-group--checkbox">
+                            <input 
+                                type="checkbox" 
+                                id="terms" 
+                                name="terms" 
+                                class="form-checkbox"
+                                required
+                            >
+                            <label for="terms" class="form-checkbox-label">
+                                I agree to the <a href="#" class="form-link">Terms & Conditions</a>
+                            </label>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn--submit">Signup</button>
+
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================================
+     SECTION 8: FOOTER
+     Add this at the end of your <body> tag in index.html
+     =================================== -->
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer__wrapper">
+            
+            <!-- Column 1: Logo, Social Media, Copyright -->
+            <div class="footer__column footer__column--brand">
+                <!-- Logo -->
+                <a href="#" class="footer__logo">Elysara</a>
+                
+                <!-- Social Media -->
+                <div class="footer__social">
+                    <p class="footer__social-title">Social Media</p>
+                    <div class="footer__social-icons">
+                        <a href="#" class="footer__social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Shop -->
+            <div class="footer__column">
+                <h4 class="footer__title">SHOP</h4>
+                <ul class="footer__list">
+                    <li class="footer__list-item">
+                        <a href="#" class="footer__link">Products</a>
+                    </li>
+                    <li class="footer__list-item">
+                        <a href="#" class="footer__link">Overview</a>
+                    </li>
+                    <li class="footer__list-item">
+                        <a href="#" class="footer__link">Pricing</a>
+                    </li>
+                    <li class="footer__list-item">
+                        <a href="#" class="footer__link">Releases</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Company -->
+            <div class="footer__column">
+                <h4 class="footer__title">COMPANY</h4>
+                <ul class="footer__list">
+                    <li class="footer__list-item">
+                        <a href="#" class="footer__link">About Us</a>
+                    </li>
+                    <li class="footer__list-item">
+                        <a href="#" class="footer__link">Contact</a>
+                    </li>
+                    <li class="footer__list-item">
+                        <a href="#" class="footer__link">News</a>
+                    </li>
+                    <li class="footer__list-item">
+                        <a href="#" class="footer__link">Support</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Newsletter -->
+            <div class="footer__column footer__column--newsletter">
+                <h4 class="footer__title">STAY UP TO DATE</h4>
+                <form class="footer__newsletter" action="#" method="post">
+                    <div class="footer__newsletter-wrapper">
+                        <input 
+                            type="email" 
+                            class="footer__newsletter-input" 
+                            placeholder="Enter your email"
+                            required
+                        >
+                        <button type="submit" class="footer__newsletter-btn">
+                            SUBMIT
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- Bottom Section: Legal Links -->
+        <div class="footer__bottom">
+            <div class="footer__legal">
+                <a href="#" class="footer__legal-link">Terms</a>
+                <a href="#" class="footer__legal-link">Privacy</a>
+                <a href="#" class="footer__legal-link">Cookies</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+</body>
+</html>
